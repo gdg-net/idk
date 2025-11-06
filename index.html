@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Open Multiple Tabs</title>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Particles.js CDN -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<style>
+  /* Ensure particles canvas covers background */
+  #particles-js {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+  }
+</style>
+</head>
+<body class="bg-gray-900 text-white flex items-center justify-center min-h-screen relative">
+
+<!-- Particles Background -->
+<div id="particles-js"></div>
+
+<!-- Content Container -->
+<div class="z-10 p-8 bg-gray-800 bg-opacity-75 rounded-lg shadow-lg max-w-xl text-center">
+  <h1 class="text-3xl font-bold mb-4">Open Multiple Tabs</h1>
+  <p class="mb-6">Click the button below to open over 500 tabs. Use responsibly!</p>
+  <button id="openTabsBtn" class="bg
